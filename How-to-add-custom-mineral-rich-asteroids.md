@@ -1,0 +1,52 @@
+This requires just XML and is explained below through the code that adds steel mineral-rich asteroids.
+
+```xml
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+    <GenStepDef>
+        <defName>RimNauts2_OreSteel_GenStep_RocksFromGrid</defName>
+        <order>10</order>
+        <genStep Class="RimNauts2.AsteroidOre.RocksFromGrid">
+            <!-- asteroid rock type -->
+            <rock_def_name>Limestone</rock_def_name>
+            <!-- mineral type -->
+            <ore_def_name>MineableSteel</ore_def_name>
+            <!-- chance of mineral to spawn on the outer side of the asteroid -->
+            <ore_chance_outer>(0.30, 0.50)</ore_chance_outer>
+            <!-- chance of mineral to spawn inside the asteroid -->
+            <ore_chance_inner>(0.50, 0.70)</ore_chance_inner>
+        </genStep>
+    </GenStepDef>
+</Defs>
+```
+
+```xml
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+    <MapGeneratorDef ParentName="RimNauts2_Ore_MapGen">
+        <defName>RimNauts2_OreSteel_MapGen</defName>
+        <genSteps>
+            <!-- the def name of the gen step above -->
+            <li>RimNauts2_OreSteel_GenStep_RocksFromGrid</li>
+        </genSteps>
+    </MapGeneratorDef>
+</Defs>
+```
+
+```xml
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+    <RimNauts2.Defs.ObjectHolder ParentName="RimNauts2_ObjectHolder_Root">
+        <defName>RimNauts2_ObjectHolder_AsteroidOre_Steel</defName>
+        <label>steel ore asteroid</label>
+        <!-- the def name of the map generator above -->
+        <map_generator>RimNauts2_OreSteel_MapGen</map_generator>
+        <!-- paths to all the different textures it can spawn as -->
+        <texture_paths>
+            <li>Satellites/Ores/RimNauts2_OreSteel_1</li>
+            <li>Satellites/Ores/RimNauts2_OreSteel_2</li>
+            <li>Satellites/Ores/RimNauts2_OreSteel_3</li>
+        </texture_paths>
+    </RimNauts2.Defs.ObjectHolder>
+</Defs>
+```
