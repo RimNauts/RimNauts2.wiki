@@ -38,7 +38,7 @@ This requires just XML and is explained below through the code that adds steel m
 ```xml
 <?xml version="1.0" encoding="utf-8" ?>
 <Defs>
-    <RimNauts2.Defs.ObjectHolder ParentName="RimNauts2_ObjectHolder_Root">
+    <RimNauts2.Defs.ObjectHolder ParentName="RimNauts2_ObjectHolder_AsteroidOre_Root">
         <defName>RimNauts2_ObjectHolder_AsteroidOre_Steel</defName>
         <label>steel ore asteroid</label>
         <!-- the def name of the map generator above -->
