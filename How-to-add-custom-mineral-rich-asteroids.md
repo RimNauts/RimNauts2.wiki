@@ -19,7 +19,8 @@ This requires just XML and is explained below through the code that adds steel m
     </GenStepDef>
 </Defs>
 ```
-
+[Source](https://github.com/RimNauts/RimNauts2-Beta/blob/main/Defs/MapGen/GenStep.xml#L85)
+***
 ```xml
 <?xml version="1.0" encoding="utf-8" ?>
 <Defs>
@@ -32,7 +33,8 @@ This requires just XML and is explained below through the code that adds steel m
     </MapGeneratorDef>
 </Defs>
 ```
-
+[Source](https://github.com/RimNauts/RimNauts2-Beta/blob/main/Defs/MapGen/Ore.xml#L28)
+***
 ```xml
 <?xml version="1.0" encoding="utf-8" ?>
 <Defs>
@@ -50,3 +52,4 @@ This requires just XML and is explained below through the code that adds steel m
     </RimNauts2.Defs.ObjectHolder>
 </Defs>
 ```
+[Source](https://github.com/RimNauts/RimNauts2-Beta/blob/main/Defs/ObjectHolder/AsteroidOre.xml#L12)
