@@ -12,9 +12,9 @@ This requires just XML and is explained below through the code that adds steel m
             <!-- mineral type -->
             <ore_def_name>MineableSteel</ore_def_name>
             <!-- chance of mineral to spawn on the outer side of the asteroid -->
-            <ore_chance_outer>(0.30, 0.50)</ore_chance_outer>
+            <ore_chance_outer>(0.01, 0.02)</ore_chance_outer>
             <!-- chance of mineral to spawn inside the asteroid -->
-            <ore_chance_inner>(0.50, 0.70)</ore_chance_inner>
+            <ore_chance_inner>(0.30, 0.50)</ore_chance_inner>
             <!-- the size of the inner core (higher value means smaller core) -->
             <inner_elevation>0.75</inner_elevation>
             <!-- elevation where the thin roof will be set (very high value is the same as not having a roof) -->
