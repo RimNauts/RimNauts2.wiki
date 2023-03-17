@@ -15,6 +15,10 @@ This requires just XML and is explained below through the code that adds steel m
             <ore_chance_outer>(0.30, 0.50)</ore_chance_outer>
             <!-- chance of mineral to spawn inside the asteroid -->
             <ore_chance_inner>(0.50, 0.70)</ore_chance_inner>
+            <!-- the size of the inner core (higher value means smaller core) -->
+            <inner_elevation>0.75</inner_elevation>
+            <!-- elevation where the thin roof will be set (very high value is the same as not having a roof) -->
+            <roof_elevation>0.55</roof_elevation>
         </genStep>
     </GenStepDef>
 </Defs>
