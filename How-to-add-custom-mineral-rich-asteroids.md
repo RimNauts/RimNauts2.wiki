@@ -53,6 +53,8 @@ This requires just XML and is explained below through the code that adds steel m
             <li>Satellites/Ores/RimNauts2_OreSteel_2</li>
             <li>Satellites/Ores/RimNauts2_OreSteel_3</li>
         </texture_paths>
+        <!-- the weight of this asteroid to be spawned, higher = more likely to spawn compared to the other ores. Gold is 250 for reference -->
+	<spawn_weight>1000</spawn_weight>
     </RimNauts2.Defs.ObjectHolder>
 </Defs>
 ```
