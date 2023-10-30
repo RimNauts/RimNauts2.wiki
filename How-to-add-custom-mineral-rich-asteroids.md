@@ -67,7 +67,7 @@ This requires just XML and is explained below through the code that adds steel m
 ```xml
 <?xml version="1.0" encoding="utf-8" ?>
 <Defs>
-    <Universum.Defs.CelestialObject Name="RimNauts2_CelestialObject_AsteroidOre_Steel" ParentName="RimNauts2_CelestialObject_AsteroidOre">
+    <Universum.Defs.CelestialObject ParentName="RimNauts2_CelestialObject_AsteroidOre">
         <defName>RimNauts2_CelestialObject_AsteroidOre_Steel</defName>
         <objectHolder>
             <mapGeneratorDef>RimNauts2_OreSteel_MapGen</mapGeneratorDef>
