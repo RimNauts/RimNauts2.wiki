@@ -94,3 +94,26 @@ This requires just XML and is explained below through the code that adds steel m
 </Defs>
 ```
 [Source](https://github.com/RimNauts/RimNauts2/blob/main/Defs/CelestialObjectDefs/AsteroidOre.xml#L28)
+***
+In the end you need to add a patch so it can be added to the generation step.
+```xml
+<?xml version="1.0" encoding="utf-8" ?>
+<Patch>
+    <Operation Class="PatchOperationFindMod">
+        <mods>
+            <li>RimNauts 2</li>
+        </mods>
+        <match Class="PatchOperationAdd">
+            <xpath>Defs/Universum.Defs.ObjectGeneration[defName="RimNauts2_ObjectGeneration_AsteroidOre"]/objectGroup</xpath>
+            <value>
+                <li>
+                    <!-- celestial object def from before -->
+                    <celestialDefName>RimNauts2_CelestialObject_AsteroidOre_Steel</celestialDefName>
+                    <!-- decides the chance of picking this object when randomly picking the next asteroid to spawn. Gold has 250 as a reference -->
+                    <tickets>1000</tickets>
+                </li>
+            </value>
+        </match>
+    </Operation>
+</Patch>
+```
