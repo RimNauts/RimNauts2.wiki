@@ -42,20 +42,46 @@ This requires just XML and is explained below through the code that adds steel m
 ```xml
 <?xml version="1.0" encoding="utf-8" ?>
 <Defs>
-    <RimNauts2.Defs.ObjectHolder ParentName="RimNauts2_ObjectHolder_AsteroidOre_Root">
-        <defName>RimNauts2_ObjectHolder_AsteroidOre_Steel</defName>
-        <label>steel ore asteroid</label>
-        <!-- the def name of the map generator above -->
-        <map_generator>RimNauts2_OreSteel_MapGen</map_generator>
-        <!-- paths to all the different textures it can spawn as -->
-        <texture_paths>
-            <li>Satellites/Ores/RimNauts2_OreSteel_1</li>
-            <li>Satellites/Ores/RimNauts2_OreSteel_2</li>
-            <li>Satellites/Ores/RimNauts2_OreSteel_3</li>
-        </texture_paths>
-        <!-- the weight of this asteroid to be spawned, higher = more likely to spawn compared to the other ores. Gold is 250 for reference -->
-	<spawn_weight>1000</spawn_weight>
-    </RimNauts2.Defs.ObjectHolder>
+    <Universum.Defs.Component ParentName="RimNauts2_Component_AsteroidOre">
+        <defName>RimNauts2_Component_AsteroidOre_Steel</defName>
+        <overwriteText>Steel</overwriteText>
+        <color>(211, 211, 211)</color>
+    </Universum.Defs.Component>
 </Defs>
 ```
-[Source](https://github.com/RimNauts/RimNauts2/blob/main/Defs/ObjectHolder/AsteroidOre.xml#L12)
+[Source](https://github.com/RimNauts/RimNauts2/blob/main/Defs/CelestialComponentDefs/AsteroidOre.xml#L13)
+***
+```xml
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+    <Universum.Defs.Mesh ParentName="RimNauts2_Mesh_Asteroid_2">
+        <defName>RimNauts2_Mesh_AsteroidOre_Steel</defName>
+        <materialDefName>RimNauts2_Material_Surface_Metal</materialDefName>
+        <maxElevationColor>(188, 143, 143)</maxElevationColor>
+        <minElevationColor>(157, 108, 108)</minElevationColor>
+    </Universum.Defs.Mesh>
+</Defs>
+```
+[Source](https://github.com/RimNauts/RimNauts2/blob/main/Defs/MeshDefs/AsteroidOres.xml#L9)
+***
+```xml
+<?xml version="1.0" encoding="utf-8" ?>
+<Defs>
+    <Universum.Defs.CelestialObject Name="RimNauts2_CelestialObject_AsteroidOre_Steel" ParentName="RimNauts2_CelestialObject_AsteroidOre">
+        <defName>RimNauts2_CelestialObject_AsteroidOre_Steel</defName>
+        <objectHolder>
+            <mapGeneratorDef>RimNauts2_OreSteel_MapGen</mapGeneratorDef>
+            <description>Steel ore asteroid</description>
+        </objectHolder>
+        <components>
+            <li>RimNauts2_Component_AsteroidOre_Steel</li>
+        </components>
+        <shape>
+            <meshes>
+                <li>RimNauts2_Mesh_AsteroidOre_Steel</li>
+            </meshes>
+        </shape>
+    </Universum.Defs.CelestialObject>
+</Defs>
+```
+[Source](https://github.com/RimNauts/RimNauts2/blob/main/Defs/CelestialObjectDefs/AsteroidOre.xml#L28)
