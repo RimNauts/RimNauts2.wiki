@@ -44,7 +44,9 @@ This requires just XML and is explained below through the code that adds steel m
 <Defs>
     <Universum.Defs.Component ParentName="RimNauts2_Component_AsteroidOre">
         <defName>RimNauts2_Component_AsteroidOre_Steel</defName>
+        <!-- overwrites the label instead of using the random name generated -->
         <overwriteText>Steel</overwriteText>
+        <!-- changes the color of the label (keep this bright) -->
         <color>(211, 211, 211)</color>
     </Universum.Defs.Component>
 </Defs>
@@ -56,8 +58,11 @@ This requires just XML and is explained below through the code that adds steel m
 <Defs>
     <Universum.Defs.Mesh ParentName="RimNauts2_Mesh_Asteroid_2">
         <defName>RimNauts2_Mesh_AsteroidOre_Steel</defName>
+        <!-- sets the material. if you don't know what this means, just use this material -->
         <materialDefName>RimNauts2_Material_Surface_Metal</materialDefName>
+        <!-- defines the color on the rim of the crater -->
         <maxElevationColor>(188, 143, 143)</maxElevationColor>
+        <!-- defines the color on the center of the crater (this should be darker) -->
         <minElevationColor>(157, 108, 108)</minElevationColor>
     </Universum.Defs.Mesh>
 </Defs>
@@ -70,14 +75,18 @@ This requires just XML and is explained below through the code that adds steel m
     <Universum.Defs.CelestialObject ParentName="RimNauts2_CelestialObject_AsteroidOre">
         <defName>RimNauts2_CelestialObject_AsteroidOre_Steel</defName>
         <objectHolder>
+            <!-- uses the mapgen from before -->
             <mapGeneratorDef>RimNauts2_OreSteel_MapGen</mapGeneratorDef>
+            <!-- description for the object -->
             <description>Steel ore asteroid</description>
         </objectHolder>
         <components>
+            <!-- component from before -->
             <li>RimNauts2_Component_AsteroidOre_Steel</li>
         </components>
         <shape>
             <meshes>
+                <!-- mesh from before -->
                 <li>RimNauts2_Mesh_AsteroidOre_Steel</li>
             </meshes>
         </shape>
